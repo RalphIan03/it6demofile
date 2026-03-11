@@ -9,6 +9,7 @@ function retrieveUser(){
     $stmnt->execute();
 
     return $stmnt;
+
 }
 
 ?>

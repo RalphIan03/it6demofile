@@ -43,7 +43,7 @@ $userData = retrieveUser();
                     <td data-label="Username"><?= $items['username']?></td>
                     <td data-label="Actions">
                         <button class="action-btn edit-btn">Edit</button>
-                        <button class="action-btn delete-btn">Delete</button>
+                        <a class="action-btn delete-btn" href="../functions/deleteuser.php?userid=<?=$items['id']?>">Delete</a>
                     </td>
                 </tr>
                 <?php } ?>
